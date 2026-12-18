@@ -1,0 +1,37 @@
+# macOS OS metadata
+.DS_Store
+**/.DS_Store
+._*
+
+# Swift Package Manager & Xcode build artifacts
+.build/
+.swiftpm/
+dist/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Secrets & environment files (retain *.example templates)
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.mobileprovision
+*.provisionprofile
+secrets/
+config.json
+config.corrupted-*.json
+
+# Editor / IDE caches
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
